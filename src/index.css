@@ -1,30 +1,42 @@
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap');
 
 :root {
-  /* Color tokens */
-  --ink: #0B1120;
-  --ink-raised: #111A2E;
-  --ink-card: #131D33;
-  --line: #223052;
-  --line-soft: #1B2740;
-  --text: #EDF1F7;
-  --text-dim: #94A3B8;
-  --text-faint: #5B6B8C;
-  --cyan: #4DD2FF;
-  --cyan-dim: rgba(77, 210, 255, 0.12);
-  --amber: #FFB454;
-  --amber-dim: rgba(255, 180, 84, 0.14);
-  --green: #34D399;
-  --red: #FB7185;
+  /* Color tokens — light theme: white, charcoal and orange accent */
+  --ink: #FFFFFF;
+  --ink-raised: #F9FAFB;
+  --ink-card: #FFFFFF;
+  --ink-dark: #171717;
+  --ink-dark-2: #232323;
+  --surface-soft: #F2F4F7;
+  --line: #EAECF0;
+  --line-soft: #F2F4F7;
+  --text: #1D2939;
+  --text-strong: #171717;
+  --text-body: #344054;
+  --text-dim: #667085;
+  --text-faint: #98A2B3;
+  --accent: #FD853A;
+  --accent-hover: #E46E24;
+  --accent-soft: #FEB273;
+  --accent-dim: rgba(253, 133, 58, 0.12);
+  /* Legacy names kept so app pages (login/admin/profile) pick up the theme */
+  --cyan: var(--accent);
+  --cyan-dim: var(--accent-dim);
+  --amber: #F79009;
+  --amber-dim: rgba(247, 144, 9, 0.12);
+  --green: #12B76A;
+  --red: #F04438;
 
   /* Type tokens */
-  --font-display: 'Space Grotesk', sans-serif;
-  --font-body: 'Inter', sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  --font-display: 'Urbanist', 'Geist', sans-serif;
+  --font-body: 'Geist', 'Urbanist', sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
 
-  --radius-sm: 8px;
-  --radius-md: 14px;
-  --radius-lg: 22px;
+  --radius-sm: 10px;
+  --radius-md: 20px;
+  --radius-lg: 32px;
+  --radius-xl: 50px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 * { box-sizing: border-box; }
@@ -71,7 +83,7 @@ input:focus, select:focus, textarea:focus {
 
 input::placeholder { color: var(--text-faint); }
 
-::selection { background: var(--cyan-dim); color: var(--text); }
+::selection { background: var(--accent); color: #fff; }
 
 a:focus-visible,
 button:focus-visible,
@@ -85,7 +97,7 @@ textarea:focus-visible,
 
 .container {
   width: 100%;
-  max-width: 1180px;
+  max-width: 1298px;
   margin: 0 auto;
   padding: 0 28px;
 }

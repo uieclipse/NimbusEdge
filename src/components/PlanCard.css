@@ -11,7 +11,7 @@
 
 .plan-card--featured {
   border-color: var(--cyan);
-  background: linear-gradient(160deg, var(--ink-card), #0F2233);
+  background: var(--ink-raised);
 }
 
 .plan-card__badge {
@@ -19,7 +19,7 @@
   top: -12px;
   right: 24px;
   background: var(--cyan);
-  color: #06131F;
+  color: #fff;
   font-size: 0.72rem;
   font-weight: 700;
   padding: 4px 11px;
