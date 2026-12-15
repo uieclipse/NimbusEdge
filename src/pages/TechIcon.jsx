@@ -30,8 +30,21 @@ export const ICONS = {
   webpack: WebpackIcon,
 };
 
+// Monogram fallbacks for tools that have no bundled SVG.
+const MONOGRAMS = {
+  nextjs: 'N', angular: 'A', flutter: 'Fl', dart: 'D', firebase: 'Fb',
+  api: '{}', jquery: '$', bootstrap: 'B', material: 'M', postman: 'P',
+  eslint: 'ES', jira: 'J',
+};
+
 export default function TechIcon({ name, className }) {
   const Icon = ICONS[name];
-  if (!Icon) return null;
-  return <Icon className={className} aria-hidden="true" />;
+  if (Icon) return <Icon className={className} aria-hidden="true" />;
+  const mono = MONOGRAMS[name];
+  if (!mono) return null;
+  return (
+    <span className={`tech-mono ${className || ''}`} aria-hidden="true">
+      {mono}
+    </span>
+  );
 }
